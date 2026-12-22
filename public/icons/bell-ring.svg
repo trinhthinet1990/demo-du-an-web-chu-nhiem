@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bellGrad" x1="16" y1="10" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#4C1D95" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <circle cx="32" cy="51" r="6" fill="#FBBF24"/>
+    <path d="M32 10C22.611 10 15 17.611 15 27V36L10.8 41.6C9.8 42.9 10.7 44.8 12.4 44.8H51.6C53.3 44.8 54.2 42.9 53.2 41.6L49 36V27C49 17.611 41.389 10 32 10Z" fill="url(#bellGrad)"/>
+    <circle cx="32" cy="9" r="3.5" fill="#F59E0B"/>
+    <circle cx="47" cy="16" r="7" fill="#FB7185" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="frontUser" x1="16" y1="20" x2="36" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="backUser" x1="34" y1="22" x2="54" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#1E3A8A" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <circle cx="42" cy="24" r="8" fill="#FDBA74"/>
+    <path d="M30 48C30 40.82 35.373 35 42 35C48.627 35 54 40.82 54 48V51C54 52.657 52.657 54 51 54H33C31.343 54 30 52.657 30 51V48Z" fill="url(#backUser)"/>
+    <circle cx="24" cy="22" r="9.5" fill="#FDE68A"/>
+    <path d="M10 50C10 41.716 16.268 35 24 35C31.732 35 38 41.716 38 50V52C38 54.209 36.209 56 34 56H14C11.791 56 10 54.209 10 52V50Z" fill="url(#frontUser)"/>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="crownGrad" x1="10" y1="14" x2="54" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#92400E" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M10 46L7 20L21 31L32 14L43 31L57 20L54 46H10Z" fill="url(#crownGrad)" stroke="#B45309" stroke-width="1.5" stroke-linejoin="round"/>
+    <rect x="10" y="45" width="44" height="7" rx="3.5" fill="#B45309"/>
+    <circle cx="32" cy="12" r="3.5" fill="#FDE047"/>
+    <circle cx="7" cy="18" r="3" fill="#FDE047"/>
+    <circle cx="57" cy="18" r="3" fill="#FDE047"/>
+    <circle cx="32" cy="36" r="3.5" fill="#EF4444"/>
+  </g>
+</svg>

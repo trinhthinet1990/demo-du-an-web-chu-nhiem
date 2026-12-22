@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="roofGrad" x1="10" y1="8" x2="54" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7B54"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="wallGrad" x1="14" y1="26" x2="50" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="doorGrad" x1="26" y1="36" x2="38" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#1E293B" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="14" y="26" width="36" height="30" rx="6" fill="url(#wallGrad)"/>
+    <rect x="14" y="26" width="36" height="30" rx="6" stroke="#F59E0B" stroke-opacity="0.25" stroke-width="1.5"/>
+    <path d="M8 30L32 10L56 30" stroke="url(#roofGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12 29L32 12.5L52 29" stroke="#FDA4AF" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+    <rect x="26" y="37" width="12" height="19" rx="4" fill="url(#doorGrad)"/>
+    <circle cx="35" cy="47" r="1.5" fill="#FDE047"/>
+    <rect x="18" y="33" width="6" height="6" rx="2" fill="#93C5FD"/>
+    <rect x="40" y="33" width="6" height="6" rx="2" fill="#93C5FD"/>
+  </g>
+</svg>

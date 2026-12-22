@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cupGold" x1="16" y1="8" x2="48" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="45%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="baseGrad" x1="20" y1="46" x2="44" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="100%" stop-color="#451A03"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#78350F" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M18 15H11.5C9.843 15 8.5 16.343 8.5 18V22C8.5 26.694 12.306 30.5 17 30.5H19" stroke="#D97706" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M46 15H52.5C54.157 15 55.5 16.343 55.5 18V22C55.5 26.694 51.694 30.5 47 30.5H45" stroke="#D97706" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M17 10H47V24C47 32.284 40.284 39 32 39C23.716 39 17 32.284 17 24V10Z" fill="url(#cupGold)" stroke="#92400E" stroke-width="1.5"/>
+    <ellipse cx="32" cy="10" rx="15" ry="3.8" fill="#FEF08A" stroke="#D97706" stroke-width="1.2"/>
+    <rect x="28.5" y="38" width="7" height="9" rx="2" fill="#D97706"/>
+    <rect x="19" y="46.5" width="26" height="9.5" rx="3.5" fill="url(#baseGrad)"/>
+    <path d="M32 16.5L34.1 20.8L38.8 21.5L35.4 24.8L36.2 29.4L32 27.2L27.8 29.4L28.6 24.8L25.2 21.5L29.9 20.8L32 16.5Z" fill="#FFFBEB" stroke="#B45309" stroke-width="0.9"/>
+  </g>
+</svg>

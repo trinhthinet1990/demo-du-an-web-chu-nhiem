@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="medal3" x1="16" y1="20" x2="48" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FED7AA"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#7C2D12" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M20 8H28L32 24H24L20 8Z" fill="#10B981"/>
+    <path d="M36 8H44L40 24H32L36 8Z" fill="#34D399"/>
+    <circle cx="32" cy="39" r="17" fill="url(#medal3)" stroke="#FB923C" stroke-width="2"/>
+    <text x="32" y="45" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="18" fill="#7C2D12">3</text>
+  </g>
+</svg>
